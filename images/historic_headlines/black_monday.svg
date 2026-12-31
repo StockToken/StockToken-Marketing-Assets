@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="newsPaperBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+    <linearGradient id="crashRedGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#991b1b" />
+    </linearGradient>
+    <filter id="paperShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <!-- Dark trading desk background -->
+  <rect width="500" height="500" rx="36" fill="#090d16" />
+
+  <!-- Newspaper Sheet -->
+  <g filter="url(#paperShadow)" transform="translate(40, 30)">
+    <rect width="420" height="440" rx="12" fill="url(#newsPaperBg)" stroke="#cbd5e1" stroke-width="2" />
+
+    <!-- Newspaper Header / Masthead -->
+    <!-- Top banner -->
+    <rect x="15" y="15" width="390" height="24" fill="#0f172a" rx="4" />
+    <text x="210" y="32" text-anchor="middle" font-family="'Times New Roman', serif" font-size="12" font-weight="bold" fill="#ffffff" letter-spacing="1">WALL STREET CHRONICLE • EXTRA EDITION</text>
+
+    <!-- Main Masthead Name -->
+    <text x="210" y="72" text-anchor="middle" font-family="'Old English Text MT', 'Playfair Display', 'Times New Roman', serif" font-size="32" font-weight="900" fill="#0f172a" letter-spacing="1">The Financial Chronicle</text>
+
+    <!-- Date line bar -->
+    <line x1="15" y1="84" x2="405" y2="84" stroke="#475569" stroke-width="1.5" />
+    <text x="25" y="96" font-family="'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="bold" fill="#475569">TUESDAY, OCTOBER 20, 1987</text>
+    <text x="210" y="96" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="bold" fill="#dc2626">★ FINANCIAL MELTDOWN SPECIAL ★</text>
+    <text x="395" y="96" text-anchor="end" font-family="'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="bold" fill="#475569">25 CENTS</text>
+    <line x1="15" y1="102" x2="405" y2="102" stroke="#475569" stroke-width="1.5" />
+
+    <!-- Sub-banner: 'A FINANCIAL MELTDOWN' -->
+    <text x="210" y="125" text-anchor="middle" font-family="'Times New Roman', serif" font-style="italic" font-size="18" font-weight="bold" fill="#475569">‘A Financial Meltdown’</text>
+
+    <!-- GIANT MAIN HEADLINE -->
+    <text x="210" y="165" text-anchor="middle" font-family="'Impact', 'Arial Black', sans-serif" font-size="38" font-weight="900" fill="#0f172a" letter-spacing="-0.5">Dow Falls 508 —</text>
+    <text x="210" y="208" text-anchor="middle" font-family="'Impact', 'Arial Black', sans-serif" font-size="38" font-weight="900" fill="#dc2626" letter-spacing="-0.5">$500 Billion Loss</text>
+
+    <line x1="15" y1="220" x2="405" y2="220" stroke="#0f172a" stroke-width="2" />
+
+    <!-- Left Column: The Big Plunge Chart Box -->
+    <g transform="translate(20, 230)">
+      <rect width="165" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1" rx="4" />
+      <rect width="165" height="20" fill="#f1f5f9" rx="4" />
+      <text x="82" y="14" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#0f172a">THE MARKET'S BIG DROP</text>
+
+      <!-- Chart grid -->
+      <line x1="15" y1="35" x2="155" y2="35" stroke="#e2e8f0" stroke-width="1" />
+      <line x1="15" y1="65" x2="155" y2="65" stroke="#e2e8f0" stroke-width="1" />
+      <line x1="15" y1="95" x2="155" y2="95" stroke="#e2e8f0" stroke-width="1" />
+      <line x1="15" y1="125" x2="155" y2="125" stroke="#e2e8f0" stroke-width="1" />
+
+      <!-- Dramatic Plunging Red Line Chart -->
+      <path d="M 20 45 L 45 42 L 70 52 L 95 48 L 115 80 L 135 118 L 150 142" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+      <!-- Fill area under curve -->
+      <path d="M 20 45 L 45 42 L 70 52 L 95 48 L 115 80 L 135 118 L 150 142 L 150 145 L 20 145 Z" fill="#ef4444" opacity="0.2" />
+
+      <!-- Downward arrow icon -->
+      <polygon points="150,145 140,135 148,135 148,125 152,125 152,135 160,135" fill="#dc2626" />
+
+      <text x="82" y="142" text-anchor="middle" font-family="'Impact', sans-serif" font-size="13" fill="#dc2626">-22.6%</text>
+    </g>
+
+    <!-- Right Column: Shocked Cartoon Trader -->
+    <g transform="translate(195, 230)">
+      <rect width="210" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1" rx="4" />
+      <rect width="210" height="20" fill="#f1f5f9" rx="4" />
+      <text x="105" y="14" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#0f172a">TRADERS IN SHOCK</text>
+
+      <!-- Cartoon Broker with hands on head -->
+      <g transform="translate(105, 30)">
+        <!-- Wall Street desk / ticker -->
+        <!-- Broker Shirt/Tie -->
+        <path d="M -30 95 L -20 50 L 20 50 L 30 95 Z" fill="#3b82f6" />
+        <!-- Red Suspenders -->
+        <rect x="-16" y="50" width="6" height="45" fill="#ef4444" />
+        <rect x="10" y="50" width="6" height="45" fill="#ef4444" />
+        <!-- White collar & black tie -->
+        <polygon points="-8,50 8,50 4,75 0,90 -4,75" fill="#0f172a" />
+
+        <!-- Broker Head (Shocked expression) -->
+        <circle cx="0" cy="30" r="22" fill="#fed7aa" />
+        <!-- Hair sticking up in panic -->
+        <path d="M -22 24 C -28 10 -15 -2 0 -2 C 15 -2 28 10 22 24 Z" fill="#78350f" />
+        <!-- Wide cartoon panic eyes -->
+        <circle cx="-7" cy="28" r="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.5" />
+        <circle cx="-7" cy="28" r="2.5" fill="#0f172a" />
+        <circle cx="7" cy="28" r="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.5" />
+        <circle cx="7" cy="28" r="2.5" fill="#0f172a" />
+        <!-- Open shocked mouth -->
+        <ellipse cx="0" cy="42" rx="6" ry="7" fill="#7f1d1d" />
+
+        <!-- Hands clasping sides of head in panic -->
+        <circle cx="-25" cy="28" r="7" fill="#fed7aa" stroke="#ca8a04" stroke-width="1" />
+        <circle cx="25" cy="28" r="7" fill="#fed7aa" stroke="#ca8a04" stroke-width="1" />
+
+        <!-- Sweat droplets -->
+        <path d="M 28 12 Q 34 16 30 20 Q 26 16 28 12 Z" fill="#38bdf8" />
+        <path d="M -28 12 Q -34 16 -30 20 Q -26 16 -28 12 Z" fill="#38bdf8" />
+      </g>
+    </g>
+
+    <!-- Bottom Article Snippets / Fake Text Lines -->
+    <g fill="#64748b" opacity="0.6" transform="translate(20, 395)">
+      <rect x="0" y="0" width="120" height="4" rx="2" />
+      <rect x="0" y="8" width="110" height="4" rx="2" />
+      <rect x="0" y="16" width="115" height="4" rx="2" />
+      <rect x="0" y="24" width="90" height="4" rx="2" />
+
+      <rect x="135" y="0" width="120" height="4" rx="2" />
+      <rect x="135" y="8" width="110" height="4" rx="2" />
+      <rect x="135" y="16" width="125" height="4" rx="2" />
+      <rect x="135" y="24" width="80" height="4" rx="2" />
+
+      <rect x="270" y="0" width="115" height="4" rx="2" />
+      <rect x="270" y="8" width="120" height="4" rx="2" />
+      <rect x="270" y="16" width="100" height="4" rx="2" />
+      <rect x="270" y="24" width="110" height="4" rx="2" />
+    </g>
+  </g>
+</svg>

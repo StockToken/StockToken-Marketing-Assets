@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="saharaSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="35%" stop-color="#F59E0B" />
+      <stop offset="65%" stop-color="#FB923C" />
+      <stop offset="100%" stop-color="#FEF08A" />
+    </linearGradient>
+    <linearGradient id="duneGoldLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="duneGoldDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#9A3412" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fiery Desert Sky -->
+  <rect width="400" height="300" fill="url(#saharaSky)" />
+
+  <!-- Giant Blazing Desert Sun -->
+  <circle cx="280" cy="90" r="38" fill="#FEF08A" stroke="#F59E0B" stroke-width="3.5" />
+  <circle cx="280" cy="90" r="48" fill="#FEF08A" opacity="0.2" />
+
+  <!-- Distant Background Sand Dunes -->
+  <path d="M -20 170 Q 80 120 180 160 Q 280 110 420 160 L 420 300 L -20 300 Z" fill="#EA580C" stroke="#0F172A" stroke-width="3" />
+
+  <!-- Middle Ground Majestic S-Curve Ridge Dune -->
+  <g>
+    <!-- Shadow Side (Right Facet) -->
+    <path d="M 60 140 Q 180 180 240 220 L 420 220 L 420 150 Q 280 110 60 140 Z" fill="url(#duneGoldDark)" stroke="#0F172A" stroke-width="3.5" />
+    <!-- Sunlit Side (Left Facet) -->
+    <path d="M -20 210 Q 40 130 60 140 Q 180 180 240 220 L -20 220 Z" fill="url(#duneGoldLight)" stroke="#0F172A" stroke-width="3.5" />
+  </g>
+
+  <!-- Foreground Sweeping Razor Ridge Dune -->
+  <g>
+    <!-- Right Shadow Face -->
+    <path d="M 190 190 Q 260 225 360 250 L 420 300 L 190 300 Z" fill="url(#duneGoldDark)" stroke="#0F172A" stroke-width="4" stroke-linejoin="round" />
+    <!-- Left Sunlit Face -->
+    <path d="M -20 300 L -20 210 Q 100 170 190 190 Q 260 225 360 250 L 360 300 Z" fill="url(#duneGoldLight)" stroke="#0F172A" stroke-width="4" stroke-linejoin="round" />
+  </g>
+
+  <!-- Rippled Wind Lines in Sand -->
+  <path d="M 40 240 Q 90 230 140 242" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 60 260 Q 120 250 180 265" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 220 270 Q 280 260 330 275" fill="none" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Cartoon Camel Caravan Silhouette crossing dune ridge -->
+  <g transform="translate(130, 162) scale(0.65)" fill="#0F172A">
+    <!-- Camel 1 (Leader) -->
+    <g transform="translate(0, 0)">
+      <!-- Legs -->
+      <line x1="-8" y1="10" x2="-10" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <line x1="-3" y1="10" x2="-2" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <line x1="6" y1="10" x2="4" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <line x1="11" y1="10" x2="13" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <!-- Body & Hump -->
+      <ellipse cx="2" cy="6" rx="12" ry="7" />
+      <circle cx="2" cy="-2" r="6" />
+      <!-- Curved Neck & Head -->
+      <path d="M -8 8 Q -16 -2 -14 -12 Q -12 -16 -8 -14 Q -10 -6 -6 4 Z" />
+    </g>
+
+    <!-- Lead Line -->
+    <line x1="14" y1="6" x2="32" y2="6" stroke="#0F172A" stroke-width="1.2" />
+
+    <!-- Camel 2 -->
+    <g transform="translate(42, 0)">
+      <line x1="-8" y1="10" x2="-10" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <line x1="-3" y1="10" x2="-2" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <line x1="6" y1="10" x2="4" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <line x1="11" y1="10" x2="13" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <ellipse cx="2" cy="6" rx="12" ry="7" />
+      <circle cx="2" cy="-2" r="6" />
+      <path d="M -8 8 Q -16 -2 -14 -12 Q -12 -16 -8 -14 Q -10 -6 -6 4 Z" />
+    </g>
+
+    <!-- Camel 3 -->
+    <g transform="translate(84, 0)">
+      <line x1="-8" y1="10" x2="-10" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <line x1="-3" y1="10" x2="-2" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <line x1="6" y1="10" x2="4" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <line x1="11" y1="10" x2="13" y2="24" stroke="#0F172A" stroke-width="2.5" />
+      <ellipse cx="2" cy="6" rx="12" ry="7" />
+      <circle cx="2" cy="-2" r="6" />
+      <path d="M -8 8 Q -16 -2 -14 -12 Q -12 -16 -8 -14 Q -10 -6 -6 4 Z" />
+    </g>
+  </g>
+</svg>

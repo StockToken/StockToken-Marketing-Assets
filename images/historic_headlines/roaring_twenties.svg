@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <radialGradient id="decoBg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#2d1b06" />
+      <stop offset="60%" stop-color="#180e04" />
+      <stop offset="100%" stop-color="#080401" />
+    </radialGradient>
+    <linearGradient id="goldDeco" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="40%" stop-color="#fbbf24" />
+      <stop offset="80%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#92400e" />
+    </linearGradient>
+    <linearGradient id="dressSilk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+    <linearGradient id="dressEmerald" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="dressVelvet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#db2777" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="500" rx="36" fill="url(#decoBg)" />
+
+  <!-- Art Deco Fan & Arch Geometric Motif -->
+  <g stroke="url(#goldDeco)" stroke-width="2" fill="none" opacity="0.35">
+    <!-- Concentric Arches -->
+    <path d="M 50 420 A 200 200 0 0 1 450 420" />
+    <path d="M 90 420 A 160 160 0 0 1 410 420" />
+    <path d="M 130 420 A 120 120 0 0 1 370 420" />
+    <path d="M 170 420 A 80 80 0 0 1 330 420" />
+    <!-- Sunburst rays from center -->
+    <line x1="250" y1="420" x2="70" y2="150" />
+    <line x1="250" y1="420" x2="130" y2="100" />
+    <line x1="250" y1="420" x2="200" y2="70" />
+    <line x1="250" y1="420" x2="250" y2="50" stroke-width="3" />
+    <line x1="250" y1="420" x2="300" y2="70" />
+    <line x1="250" y1="420" x2="370" y2="100" />
+    <line x1="250" y1="420" x2="430" y2="150" />
+  </g>
+
+  <!-- Gold Glitter Sparkles -->
+  <g fill="#fbbf24" opacity="0.8">
+    <circle cx="80" cy="80" r="3" />
+    <circle cx="120" cy="140" r="2" />
+    <circle cx="380" cy="90" r="3.5" />
+    <circle cx="420" cy="160" r="2.5" />
+    <polygon points="250,80 254,90 264,94 254,98 250,108 246,98 236,94 246,90" fill="#fef08a" />
+  </g>
+
+  <!-- Flapper Chorus Line (4 Stylized 1920s Cartoon Dancers) -->
+  <!-- DANCER 1 (Leftmost - Blonde in Cream Silk Flapper Dress) -->
+  <g transform="translate(75, 120)">
+    <!-- Flapper Head & Headband -->
+    <circle cx="25" cy="30" r="16" fill="#fde68a" />
+    <!-- Bob Haircut -->
+    <path d="M 8 26 C 8 10 42 10 42 26 C 42 35 38 40 38 40 C 38 32 34 22 25 22 C 16 22 12 32 12 40 Z" fill="#1c1917" />
+    <!-- Headband with Feather -->
+    <line x1="9" y1="26" x2="41" y2="26" stroke="#fbbf24" stroke-width="3" />
+    <path d="M 36 26 Q 44 8 42 0 Q 38 12 36 26 Z" fill="#fef08a" />
+    <!-- Pearl Necklace -->
+    <ellipse cx="25" cy="52" rx="6" ry="12" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="2,2" />
+    <!-- Flapper Dress with Fringe Tiers -->
+    <path d="M 14 50 L 36 50 L 42 160 L 8 160 Z" fill="url(#dressSilk)" stroke="#ca8a04" stroke-width="1.5" />
+    <!-- Tiered Fringes -->
+    <path d="M 10 110 L 40 110 L 42 135 L 8 135 Z" fill="#fef3c7" opacity="0.9" />
+    <path d="M 8 135 L 42 135 L 44 165 L 6 165 Z" fill="#fef08a" opacity="0.9" />
+    <!-- Legs & 1920s T-Strap Mary Jane Heels -->
+    <line x1="18" y1="165" x2="16" y2="270" stroke="#fde68a" stroke-width="6" stroke-linecap="round" />
+    <line x1="32" y1="165" x2="36" y2="270" stroke="#fde68a" stroke-width="6" stroke-linecap="round" />
+    <!-- Heels -->
+    <polygon points="12,268 20,268 22,280 14,280 10,274" fill="#ca8a04" />
+    <polygon points="32,268 40,268 44,280 36,280 30,274" fill="#ca8a04" />
+  </g>
+
+  <!-- DANCER 2 (Second Left - Dark Hair in Sequin Tiered Dress) -->
+  <g transform="translate(160, 110)">
+    <circle cx="25" cy="30" r="16" fill="#fed7aa" />
+    <!-- Finger Waves Hairstyle -->
+    <path d="M 8 28 C 8 8 42 8 42 28 C 42 42 38 42 36 34 C 30 20 20 20 14 34 Z" fill="#292524" />
+    <!-- Art Deco Jeweled Headband -->
+    <line x1="8" y1="24" x2="42" y2="24" stroke="#e2e8f0" stroke-width="3" />
+    <circle cx="25" cy="24" r="3" fill="#38bdf8" />
+    <!-- Flapper Emerald / Silver Dress -->
+    <path d="M 12 50 L 38 50 L 44 170 L 6 170 Z" fill="url(#dressEmerald)" stroke="#047857" stroke-width="1.5" />
+    <!-- Fringe ruffles -->
+    <line x1="8" y1="90" x2="42" y2="90" stroke="#a7f3d0" stroke-width="3" stroke-dasharray="3,3" />
+    <line x1="7" y1="120" x2="43" y2="120" stroke="#a7f3d0" stroke-width="3" stroke-dasharray="3,3" />
+    <line x1="6" y1="150" x2="44" y2="150" stroke="#a7f3d0" stroke-width="3" stroke-dasharray="3,3" />
+    <!-- Legs & Heels -->
+    <line x1="18" y1="170" x2="16" y2="280" stroke="#fed7aa" stroke-width="6" stroke-linecap="round" />
+    <line x1="32" y1="170" x2="38" y2="280" stroke="#fed7aa" stroke-width="6" stroke-linecap="round" />
+    <polygon points="12,278 20,278 22,290 14,290 10,284" fill="#065f46" />
+    <polygon points="34,278 42,278 46,290 38,290 32,284" fill="#065f46" />
+  </g>
+
+  <!-- DANCER 3 (Second Right - Glamorous Velvet Flapper) -->
+  <g transform="translate(255, 115)">
+    <circle cx="25" cy="30" r="16" fill="#fde68a" />
+    <path d="M 8 26 C 8 10 42 10 42 26 C 42 38 36 34 32 26 C 26 22 18 22 14 34 Z" fill="#451a03" />
+    <line x1="9" y1="24" x2="41" y2="24" stroke="#fbbf24" stroke-width="3" />
+    <circle cx="36" cy="24" r="3" fill="#ef4444" />
+    <path d="M 14 50 L 36 50 L 42 165 L 8 165 Z" fill="url(#dressVelvet)" stroke="#be185d" stroke-width="1.5" />
+    <!-- Fringe layered hem -->
+    <path d="M 8 140 Q 25 155 42 140 L 44 170 Q 25 185 6 170 Z" fill="#fbcfe8" opacity="0.8" />
+    <!-- Legs & Heels -->
+    <line x1="18" y1="165" x2="16" y2="275" stroke="#fde68a" stroke-width="6" stroke-linecap="round" />
+    <line x1="32" y1="165" x2="36" y2="275" stroke="#fde68a" stroke-width="6" stroke-linecap="round" />
+    <polygon points="12,273 20,273 22,285 14,285 10,279" fill="#9d174d" />
+    <polygon points="32,273 40,273 44,285 36,285 30,279" fill="#9d174d" />
+  </g>
+
+  <!-- DANCER 4 (Rightmost - Feather Boa & Champagne Glass) -->
+  <g transform="translate(345, 110)">
+    <circle cx="25" cy="30" r="16" fill="#fed7aa" />
+    <path d="M 8 26 C 8 10 42 10 42 26 C 42 36 36 34 32 24 C 26 20 18 20 14 32 Z" fill="#1c1917" />
+    <line x1="9" y1="24" x2="41" y2="24" stroke="#e2e8f0" stroke-width="3" />
+    <!-- Feather dress with black plumes -->
+    <path d="M 12 50 L 38 50 L 45 170 L 5 170 Z" fill="url(#dressSilk)" stroke="#ca8a04" stroke-width="1.5" />
+    <!-- Feather plume accents on skirt -->
+    <path d="M 10 130 C 15 155 5 175 12 185" stroke="#1c1917" stroke-width="3" stroke-linecap="round" />
+    <path d="M 22 125 C 28 150 20 175 25 185" stroke="#1c1917" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 34 130 C 40 155 35 175 42 185" stroke="#1c1917" stroke-width="3" stroke-linecap="round" />
+    <!-- Hand holding champagne coupe glass -->
+    <path d="M 38 60 Q 55 50 50 35" stroke="#fed7aa" stroke-width="4" stroke-linecap="round" fill="none" />
+    <!-- Champagne glass -->
+    <path d="M 42 25 L 58 25 L 50 35 Z" fill="#fbbf24" stroke="#ffffff" stroke-width="1" />
+    <line x1="50" y1="35" x2="50" y2="45" stroke="#ffffff" stroke-width="1.5" />
+    <line x1="45" y1="45" x2="55" y2="45" stroke="#ffffff" stroke-width="1.5" />
+    <!-- Bubbles from glass -->
+    <circle cx="50" cy="18" r="1.5" fill="#fef08a" />
+    <circle cx="53" cy="12" r="2" fill="#fef08a" />
+
+    <!-- Legs & Heels -->
+    <line x1="18" y1="170" x2="16" y2="280" stroke="#fed7aa" stroke-width="6" stroke-linecap="round" />
+    <line x1="32" y1="170" x2="38" y2="280" stroke="#fed7aa" stroke-width="6" stroke-linecap="round" />
+    <polygon points="12,278 20,278 22,290 14,290 10,284" fill="#ca8a04" />
+    <polygon points="34,278 42,278 46,290 38,290 32,284" fill="#ca8a04" />
+  </g>
+
+  <!-- Bottom Art Deco Plaque -->
+  <g transform="translate(250, 445)">
+    <rect x="-150" y="-18" width="300" height="36" rx="6" fill="#1c1917" stroke="url(#goldDeco)" stroke-width="2" />
+    <text x="0" y="6" text-anchor="middle" font-family="'Playfair Display', serif" font-size="15" font-weight="bold" fill="#fbbf24" letter-spacing="3">ROARING TWENTIES • 1929</text>
+  </g>
+</svg>

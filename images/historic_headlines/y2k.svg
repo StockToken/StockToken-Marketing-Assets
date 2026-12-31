@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <radialGradient id="y2kBg" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#4c1d95" />
+      <stop offset="60%" stop-color="#2e1065" />
+      <stop offset="100%" stop-color="#170438" />
+    </radialGradient>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="redGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="limeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a3e635" />
+      <stop offset="50%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#16a34a" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="500" rx="36" fill="url(#y2kBg)" />
+
+  <!-- Subtle CRT scanlines & digital grid -->
+  <g opacity="0.12" stroke="#a855f7" stroke-width="1.5">
+    <line x1="0" y1="50" x2="500" y2="50" />
+    <line x1="0" y1="100" x2="500" y2="100" />
+    <line x1="0" y1="150" x2="500" y2="150" />
+    <line x1="0" y1="200" x2="500" y2="200" />
+    <line x1="0" y1="250" x2="500" y2="250" />
+    <line x1="0" y1="300" x2="500" y2="300" />
+    <line x1="0" y1="350" x2="500" y2="350" />
+    <line x1="0" y1="400" x2="500" y2="400" />
+    <line x1="0" y1="450" x2="500" y2="450" />
+  </g>
+
+  <!-- Digital glitch particles & floppy disk icon -->
+  <g opacity="0.25" fill="#22c55e">
+    <circle cx="80" cy="100" r="3" />
+    <circle cx="420" cy="140" r="4" />
+    <circle cx="70" cy="410" r="5" />
+    <circle cx="430" cy="390" r="3" />
+    <rect x="390" y="80" width="16" height="4" rx="2" />
+    <rect x="60" y="280" width="12" height="3" rx="1" />
+  </g>
+
+  <!-- "I SURVIVED" in bold distressed red -->
+  <g filter="url(#redGlow)" transform="rotate(-2 250 145)">
+    <!-- Red text with rugged edges -->
+    <text x="250" y="155" text-anchor="middle" font-family="'Impact', 'Arial Black', sans-serif" font-size="52" font-weight="900" fill="#ef4444" letter-spacing="4">I SURVIVED</text>
+    <text x="250" y="155" text-anchor="middle" font-family="'Impact', 'Arial Black', sans-serif" font-size="52" font-weight="900" fill="#f87171" letter-spacing="4" opacity="0.3" transform="translate(-1, -1)">I SURVIVED</text>
+  </g>
+
+  <!-- Splatter / Brush "Y2K" -->
+  <g filter="url(#neonGlow)">
+    <!-- Splatters around Y2K -->
+    <circle cx="110" cy="270" r="6" fill="#22c55e" />
+    <circle cx="100" cy="290" r="3" fill="#4ade80" />
+    <circle cx="270" cy="380" r="5" fill="#22c55e" />
+    <circle cx="285" cy="365" r="3" fill="#86efac" />
+    <circle cx="400" cy="240" r="5" fill="#4ade80" />
+    <circle cx="415" cy="260" r="3.5" fill="#22c55e" />
+    <path d="M 85 240 Q 95 245 90 260 Q 80 250 85 240 Z" fill="#22c55e" />
+    <path d="M 395 345 Q 410 355 405 370 Q 390 360 395 345 Z" fill="#22c55e" />
+
+    <!-- Stylized "Y" Brush -->
+    <path d="M 125 210 Q 145 270 168 315 L 160 380 Q 148 385 140 375 L 148 320 Q 120 280 102 225 C 98 215 110 205 125 210 Z" fill="#22c55e" />
+    <path d="M 150 290 Q 170 260 195 215 C 205 205 218 215 210 228 Q 185 270 162 305 Z" fill="#4ade80" />
+
+    <!-- Stylized "2" Brush -->
+    <path d="M 215 260 C 210 220 250 205 285 220 C 315 235 305 275 270 305 L 210 355 C 200 363 210 375 225 375 L 295 375 C 305 375 305 360 292 360 L 238 360 L 282 320 C 322 285 330 230 288 205 C 242 180 195 210 202 260 C 204 272 217 272 215 260 Z" fill="#22c55e" />
+    <path d="M 225 245 C 235 218 275 215 292 235 C 298 245 288 265 268 285 L 230 325" stroke="#86efac" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.6" />
+
+    <!-- Stylized "K" Brush -->
+    <path d="M 330 200 L 335 385 C 335 395 318 395 318 385 L 315 200 C 315 190 330 190 330 200 Z" fill="#22c55e" />
+    <path d="M 325 295 Q 360 250 388 212 C 398 202 410 215 400 225 Q 370 265 342 300 Z" fill="#4ade80" />
+    <path d="M 335 290 Q 365 335 395 380 C 405 392 390 402 380 392 Q 352 350 325 310 Z" fill="#22c55e" />
+  </g>
+
+  <!-- Retro Millennium 2000 Badge / Bug -->
+  <g transform="translate(250, 435)">
+    <rect x="-110" y="-18" width="220" height="36" rx="18" fill="#0f172a" stroke="#22c55e" stroke-width="2" />
+    <text x="0" y="6" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" font-weight="bold" fill="#4ade80" letter-spacing="2">BUG PATCH: 100%</text>
+  </g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hollywoodSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+    <linearGradient id="hillTan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CA8A04" />
+      <stop offset="60%" stop-color="#A16207" />
+      <stop offset="100%" stop-color="#78350F" />
+    </linearGradient>
+  </defs>
+
+  <!-- Vivid California Blue Sky -->
+  <rect width="400" height="300" fill="url(#hollywoodSky)" />
+
+  <!-- California Sun -->
+  <circle cx="340" cy="50" r="30" fill="#FDE047" stroke="#F59E0B" stroke-width="3" />
+  <!-- Sunbeams -->
+  <line x1="340" y1="10" x2="340" y2="0" stroke="#FDE047" stroke-width="3" stroke-linecap="round" />
+  <line x1="380" y1="50" x2="390" y2="50" stroke="#FDE047" stroke-width="3" stroke-linecap="round" />
+  <line x1="300" y1="50" x2="290" y2="50" stroke="#FDE047" stroke-width="3" stroke-linecap="round" />
+  <line x1="370" y1="20" x2="378" y2="12" stroke="#FDE047" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Mount Lee Hillside (Layered Chaparral Terrain) -->
+  <path d="M -20 180 Q 80 120 200 135 Q 320 150 420 110 L 420 300 L -20 300 Z" fill="url(#hillTan)" stroke="#0F172A" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Foreground Green Shrubs / Scrub Patches -->
+  <path d="M 30 240 Q 60 210 90 240 Z" fill="#15803D" stroke="#0F172A" stroke-width="2.5" />
+  <path d="M 140 260 Q 170 230 200 260 Z" fill="#16A34A" stroke="#0F172A" stroke-width="2.5" />
+  <path d="M 280 230 Q 320 195 360 230 Z" fill="#15803D" stroke="#0F172A" stroke-width="2.5" />
+  <path d="M 330 260 Q 360 230 390 260 Z" fill="#16A34A" stroke="#0F172A" stroke-width="2.5" />
+
+  <!-- Radio Antennas on Hilltop -->
+  <g transform="translate(320, 85)">
+    <line x1="0" y1="0" x2="0" y2="35" stroke="#0F172A" stroke-width="2.5" />
+    <line x1="-6" y1="10" x2="6" y2="10" stroke="#0F172A" stroke-width="2" />
+    <line x1="-10" y1="20" x2="10" y2="20" stroke="#0F172A" stroke-width="2" />
+    <circle cx="0" cy="0" r="3" fill="#EF4444" />
+  </g>
+
+  <!-- Iconic HOLLYWOOD Sign Letters -->
+  <g transform="translate(18, 120)" fill="#FFFFFF" stroke="#0F172A" stroke-width="3" stroke-linejoin="round">
+    <!-- Drop Shadow / Scaffolding under each letter -->
+    <!-- H -->
+    <path d="M 10 20 L 18 20 L 18 35 L 28 35 L 28 20 L 36 20 L 36 60 L 28 60 L 28 43 L 18 43 L 18 60 L 10 60 Z" />
+    <!-- O -->
+    <path d="M 45 22 Q 45 18 58 18 Q 71 18 71 22 L 71 58 Q 71 62 58 62 Q 45 62 45 58 Z M 53 28 L 53 52 Q 53 54 58 54 Q 63 54 63 52 L 63 28 Q 63 26 58 26 Q 53 26 53 28 Z" fill-rule="evenodd" />
+    <!-- L -->
+    <path d="M 80 20 L 88 20 L 88 53 L 106 53 L 106 60 L 80 60 Z" />
+    <!-- L -->
+    <path d="M 114 20 L 122 20 L 122 53 L 140 53 L 140 60 L 114 60 Z" />
+    <!-- Y -->
+    <path d="M 148 20 L 157 20 L 165 38 L 173 20 L 182 20 L 170 44 L 170 60 L 161 60 L 161 44 Z" />
+    <!-- W -->
+    <path d="M 190 20 L 199 20 L 205 48 L 212 20 L 219 20 L 226 48 L 232 20 L 241 20 L 231 60 L 222 60 L 216 35 L 209 60 L 200 60 Z" />
+    <!-- O -->
+    <path d="M 249 22 Q 249 18 262 18 Q 275 18 275 22 L 275 58 Q 275 62 262 62 Q 249 62 249 58 Z M 257 28 L 257 52 Q 257 54 262 54 Q 267 54 267 52 L 267 28 Q 267 26 262 26 Q 257 26 257 28 Z" fill-rule="evenodd" />
+    <!-- O -->
+    <path d="M 283 22 Q 283 18 296 18 Q 309 18 309 22 L 309 58 Q 309 62 296 62 Q 283 62 283 58 Z M 291 28 L 291 52 Q 291 54 296 54 Q 301 54 301 52 L 301 28 Q 301 26 296 26 Q 291 26 291 28 Z" fill-rule="evenodd" />
+    <!-- D -->
+    <path d="M 317 20 L 333 20 Q 345 20 345 32 L 345 48 Q 345 60 333 60 L 317 60 Z M 325 27 L 325 53 L 332 53 Q 337 53 337 47 L 337 33 Q 337 27 332 27 Z" fill-rule="evenodd" />
+  </g>
+
+  <!-- Palm Tree in Foreground (Left) -->
+  <g transform="translate(40, 200)">
+    <path d="M 0 100 Q 15 40 -5 0" fill="none" stroke="#78350F" stroke-width="7" stroke-linecap="round" />
+    <!-- Palm Leaves -->
+    <g transform="translate(-5, 0)" fill="#16A34A" stroke="#0F172A" stroke-width="2">
+      <path d="M 0 0 Q -30 -20 -45 5 Q -25 0 0 0 Z" />
+      <path d="M 0 0 Q -15 -35 -5 -45 Q -2 -20 0 0 Z" />
+      <path d="M 0 0 Q 25 -35 40 -20 Q 15 -10 0 0 Z" />
+      <path d="M 0 0 Q 35 -10 45 15 Q 20 5 0 0 Z" />
+      <path d="M 0 0 Q 10 15 25 35 Q 5 15 0 0 Z" />
+      <path d="M 0 0 Q -20 20 -35 30 Q -10 15 0 0 Z" />
+    </g>
+  </g>
+
+  <!-- Golden Hollywood Walk-of-Fame Star in Corner -->
+  <g transform="translate(360, 260) scale(0.7)">
+    <polygon points="0,-25 7,-7 25,-7 11,4 16,22 0,11 -16,22 -11,4 -25,-7 -7,-7" fill="#F59E0B" stroke="#0F172A" stroke-width="2.5" />
+    <circle cx="0" cy="0" r="5" fill="#DC2626" />
+  </g>
+</svg>

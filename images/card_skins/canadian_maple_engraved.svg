@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="100%" height="100%">
+  <defs>
+    <!-- Background / Leaf Gradients & Shadows -->
+    <filter id="leafShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+
+    <linearGradient id="canadianRedBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b91c1c" />
+      <stop offset="45%" stop-color="#991b1b" />
+      <stop offset="100%" stop-color="#580808" />
+    </linearGradient>
+
+    <!-- Hatch Pattern Clip -->
+    <clipPath id="mapleLeafClip">
+      <!-- 11-Point Canadian Maple Leaf Silhouette Path with Stem -->
+      <path d="
+        M 375,130 
+        L 410,240 L 440,225 L 435,265 L 490,215 L 485,280 L 515,260 L 525,295 L 610,270 L 575,340 L 635,360 L 565,410 L 675,510 L 595,540 L 625,600 L 505,580 L 590,710 L 485,640 L 440,660 L 415,620 L 415,770 L 420,830 L 400,835 L 385,835 L 380,770 L 380,620 L 355,660 L 310,640 L 205,710 L 290,580 L 170,600 L 200,540 L 120,510 L 230,410 L 160,360 L 220,340 L 185,270 L 270,295 L 280,260 L 310,280 L 305,215 L 360,265 L 355,225 L 385,240 Z
+        M 380,620 L 370,835 L 360,835 L 370,620 Z
+      " />
+    </clipPath>
+  </defs>
+
+  <!-- Maple Leaf Base Silhouette Group -->
+  <g id="EngravedMapleLeaf" filter="url(#leafShadow)">
+    
+    <!-- 1. Outer Distressed / Etched White Border -->
+    <path d="
+      M 375,120 
+      L 415,238 L 448,222 L 442,266 L 500,212 L 494,282 L 526,260 L 536,298 L 626,270 L 588,345 L 652,366 L 578,418 L 694,522 L 608,554 L 640,618 L 514,596 L 604,732 L 492,658 L 444,680 L 416,636 L 416,770 L 424,845 L 396,850 L 378,850 L 368,850 L 360,845 L 368,770 L 368,636 L 340,680 L 292,658 L 180,732 L 270,596 L 144,618 L 176,554 L 90,522 L 206,418 L 132,366 L 196,345 L 158,270 L 248,298 L 258,260 L 290,282 L 284,212 L 342,266 L 336,222 L 369,238 Z
+    " fill="#ffffff" />
+
+    <!-- 2. Inner Red Negative Leaf Body -->
+    <path d="
+      M 375,134 
+      L 410,242 L 440,227 L 434,268 L 490,218 L 484,284 L 514,264 L 524,298 L 610,274 L 575,344 L 636,364 L 566,413 L 676,512 L 596,542 L 626,602 L 506,582 L 591,712 L 486,642 L 441,662 L 414,622 L 412,770 L 418,832 L 398,836 L 384,836 L 376,836 L 368,832 L 374,770 L 372,622 L 345,662 L 300,642 L 195,712 L 280,582 L 160,602 L 190,542 L 110,512 L 220,413 L 150,364 L 211,344 L 176,274 L 262,298 L 272,264 L 302,284 L 296,218 L 352,268 L 346,227 L 376,242 Z
+    " fill="#a11414" />
+
+    <!-- 3. Fine Woodcut Horizontal Line Hatching inside Leaf -->
+    <g clip-path="url(#mapleLeafClip)" stroke="#ffffff" stroke-width="2.6" opacity="0.95">
+      <!-- Repeating horizontal woodcut incision lines across the full height -->
+      <line x1="80" y1="130" x2="690" y2="130" />
+      <line x1="80" y1="142" x2="690" y2="142" />
+      <line x1="80" y1="154" x2="690" y2="154" />
+      <line x1="80" y1="166" x2="690" y2="166" />
+      <line x1="80" y1="178" x2="690" y2="178" />
+      <line x1="80" y1="190" x2="690" y2="190" />
+      <line x1="80" y1="202" x2="690" y2="202" />
+      <line x1="80" y1="214" x2="690" y2="214" />
+      <line x1="80" y1="226" x2="690" y2="226" />
+      <line x1="80" y1="238" x2="690" y2="238" />
+      <line x1="80" y1="250" x2="690" y2="250" />
+      <line x1="80" y1="262" x2="690" y2="262" />
+      <line x1="80" y1="274" x2="690" y2="274" />
+      <line x1="80" y1="286" x2="690" y2="286" />
+      <line x1="80" y1="298" x2="690" y2="298" />
+      <line x1="80" y1="310" x2="690" y2="310" />
+      <line x1="80" y1="322" x2="690" y2="322" />
+      <line x1="80" y1="334" x2="690" y2="334" />
+      <line x1="80" y1="346" x2="690" y2="346" />
+      <line x1="80" y1="358" x2="690" y2="358" />
+      <line x1="80" y1="370" x2="690" y2="370" />
+      <line x1="80" y1="382" x2="690" y2="382" />
+      <line x1="80" y1="394" x2="690" y2="394" />
+      <line x1="80" y1="406" x2="690" y2="406" />
+      <line x1="80" y1="418" x2="690" y2="418" />
+      <line x1="80" y1="430" x2="690" y2="430" />
+      <line x1="80" y1="442" x2="690" y2="442" />
+      <line x1="80" y1="454" x2="690" y2="454" />
+      <line x1="80" y1="466" x2="690" y2="466" />
+      <line x1="80" y1="478" x2="690" y2="478" />
+      <line x1="80" y1="490" x2="690" y2="490" />
+      <line x1="80" y1="502" x2="690" y2="502" />
+      <line x1="80" y1="514" x2="690" y2="514" />
+      <line x1="80" y1="526" x2="690" y2="526" />
+      <line x1="80" y1="538" x2="690" y2="538" />
+      <line x1="80" y1="550" x2="690" y2="550" />
+      <line x1="80" y1="562" x2="690" y2="562" />
+      <line x1="80" y1="574" x2="690" y2="574" />
+      <line x1="80" y1="586" x2="690" y2="586" />
+      <line x1="80" y1="598" x2="690" y2="598" />
+      <line x1="80" y1="610" x2="690" y2="610" />
+      <line x1="80" y1="622" x2="690" y2="622" />
+      <line x1="80" y1="634" x2="690" y2="634" />
+      <line x1="80" y1="646" x2="690" y2="646" />
+      <line x1="80" y1="658" x2="690" y2="658" />
+      <line x1="80" y1="670" x2="690" y2="670" />
+      <line x1="80" y1="682" x2="690" y2="682" />
+      <line x1="80" y1="694" x2="690" y2="694" />
+      <line x1="80" y1="706" x2="690" y2="706" />
+      <line x1="80" y1="718" x2="690" y2="718" />
+      <line x1="80" y1="730" x2="690" y2="730" />
+      <line x1="80" y1="742" x2="690" y2="742" />
+      <line x1="80" y1="754" x2="690" y2="754" />
+      <line x1="80" y1="766" x2="690" y2="766" />
+      <line x1="80" y1="778" x2="690" y2="778" />
+      <line x1="80" y1="790" x2="690" y2="790" />
+      <line x1="80" y1="802" x2="690" y2="802" />
+      <line x1="80" y1="814" x2="690" y2="814" />
+      <line x1="80" y1="826" x2="690" y2="826" />
+      <line x1="80" y1="838" x2="690" y2="838" />
+    </g>
+
+    <!-- 4. Deep Engraved Leaf Veins Branching Outward from Stem -->
+    <g stroke="#ffffff" stroke-width="4" stroke-linecap="round" fill="none">
+      <!-- Main Central Spine -->
+      <path d="M 375,620 L 375,130" stroke-width="6" />
+      <path d="M 375,620 L 390,835" stroke-width="6" />
+
+      <!-- Major Left Main Vein -->
+      <path d="M 375,600 C 330,550 250,470 125,510" stroke-width="5" />
+      <path d="M 320,530 C 270,440 220,380 160,365" stroke-width="4.5" />
+      <path d="M 280,485 C 230,420 185,310 185,270" stroke-width="4" />
+      <path d="M 350,450 C 330,360 310,280 305,215" stroke-width="4" />
+
+      <!-- Major Right Main Vein -->
+      <path d="M 375,600 C 420,550 500,470 625,510" stroke-width="5" />
+      <path d="M 430,530 C 480,440 530,380 590,365" stroke-width="4.5" />
+      <path d="M 470,485 C 520,420 565,310 565,270" stroke-width="4" />
+      <path d="M 400,450 C 420,360 440,280 445,215" stroke-width="4" />
+
+      <!-- Lower Blade Left / Right Veins -->
+      <path d="M 375,615 C 310,630 250,680 205,710" stroke-width="4.5" />
+      <path d="M 375,615 C 440,630 500,680 545,710" stroke-width="4.5" />
+    </g>
+
+    <!-- 5. Central Bold Engraved "CANADA" Block Typography Banner -->
+    <g id="CanadaTypography" transform="translate(0, -10)">
+      
+      <!-- Backdrop Crimson Solid Bar under letters for clean contrast -->
+      <rect x="160" y="420" width="430" height="150" fill="#8f0f0f" rx="6" stroke="#ffffff" stroke-width="3.5" />
+
+      <!-- Letter C -->
+      <g transform="translate(180, 435)">
+        <!-- Solid background letter -->
+        <path d="M 45,15 L 18,15 C 8,15 0,23 0,33 L 0,87 C 0,97 8,105 18,105 L 45,105 L 45,85 L 20,85 L 20,35 L 45,35 Z" fill="#ffffff" />
+        <path d="M 40,22 L 20,22 C 14,22 8,28 8,34 L 8,86 C 8,92 14,98 20,98 L 40,98 L 40,88 L 22,88 L 22,32 L 40,32 Z" fill="#991b1b" />
+        <path d="M 36,26 L 22,26 L 22,94 L 36,94" stroke="#ffffff" stroke-width="2" fill="none" />
+      </g>
+
+      <!-- Letter A (First) -->
+      <g transform="translate(240, 435)">
+        <path d="M 24,15 L 0,105 L 18,105 L 23,85 L 35,85 L 40,105 L 58,105 L 34,15 Z M 29,38 L 33,70 L 25,70 Z" fill="#ffffff" />
+        <path d="M 25,24 L 6,98 L 16,98 L 20,80 L 38,80 L 42,98 L 52,98 L 33,24 Z" fill="#991b1b" />
+        <line x1="29" y1="36" x2="29" y2="76" stroke="#ffffff" stroke-width="2" />
+      </g>
+
+      <!-- Letter N -->
+      <g transform="translate(308, 435)">
+        <path d="M 0,15 L 0,105 L 18,105 L 36,45 L 36,105 L 54,105 L 54,15 L 36,15 L 18,75 L 18,15 Z" fill="#ffffff" />
+        <path d="M 6,22 L 6,98 L 14,98 L 36,25 L 48,25 L 48,98 L 40,98 L 40,30 L 18,100 L 6,100 Z" fill="#991b1b" />
+        <line x1="12" y1="22" x2="12" y2="98" stroke="#ffffff" stroke-width="2" />
+        <line x1="42" y1="22" x2="42" y2="98" stroke="#ffffff" stroke-width="2" />
+      </g>
+
+      <!-- Letter A (Second) -->
+      <g transform="translate(374, 435)">
+        <path d="M 24,15 L 0,105 L 18,105 L 23,85 L 35,85 L 40,105 L 58,105 L 34,15 Z M 29,38 L 33,70 L 25,70 Z" fill="#ffffff" />
+        <path d="M 25,24 L 6,98 L 16,98 L 20,80 L 38,80 L 42,98 L 52,98 L 33,24 Z" fill="#991b1b" />
+        <line x1="29" y1="36" x2="29" y2="76" stroke="#ffffff" stroke-width="2" />
+      </g>
+
+      <!-- Letter D -->
+      <g transform="translate(442, 435)">
+        <path d="M 0,15 L 0,105 L 28,105 C 43,105 54,94 54,79 L 54,41 C 54,26 43,15 28,15 Z M 18,35 L 26,35 C 32,35 36,39 36,45 L 36,75 C 36,81 32,85 26,85 L 18,85 Z" fill="#ffffff" />
+        <path d="M 6,22 L 6,98 L 26,98 C 38,98 46,90 46,78 L 46,42 C 46,30 38,22 26,22 Z M 18,35 L 26,35 C 30,35 32,37 32,41 L 32,79 C 32,83 30,85 26,85 L 18,85 Z" fill="#991b1b" />
+        <line x1="12" y1="22" x2="12" y2="98" stroke="#ffffff" stroke-width="2" />
+      </g>
+
+      <!-- Letter A (Third) -->
+      <g transform="translate(508, 435)">
+        <path d="M 24,15 L 0,105 L 18,105 L 23,85 L 35,85 L 40,105 L 58,105 L 34,15 Z M 29,38 L 33,70 L 25,70 Z" fill="#ffffff" />
+        <path d="M 25,24 L 6,98 L 16,98 L 20,80 L 38,80 L 42,98 L 52,98 L 33,24 Z" fill="#991b1b" />
+        <line x1="29" y1="36" x2="29" y2="76" stroke="#ffffff" stroke-width="2" />
+      </g>
+    </g>
+
+    <!-- 6. Bottom Distressed Dots & Fine Crosshatch Accents -->
+    <circle cx="375" cy="855" r="4" fill="#ffffff" />
+    <circle cx="360" cy="855" r="2.5" fill="#ffffff" />
+    <circle cx="390" cy="855" r="2.5" fill="#ffffff" />
+  </g>
+</svg>

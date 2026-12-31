@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="polarSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="35%" stop-color="#0284C7" />
+      <stop offset="70%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+    <linearGradient id="auroraGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="iceTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E0F2FE" />
+    </linearGradient>
+    <linearGradient id="iceCliff" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="60%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+    <linearGradient id="polarOcean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C4A6E" />
+      <stop offset="100%" stop-color="#082F49" />
+    </linearGradient>
+  </defs>
+
+  <!-- Polar Sky -->
+  <rect width="400" height="300" fill="url(#polarSky)" />
+
+  <!-- Aurora Borealis / Australis Shimmering Ribbon in Sky -->
+  <path d="M 0 50 Q 100 20 200 60 Q 300 100 400 30 L 400 80 Q 300 140 200 90 Q 100 50 0 90 Z" fill="url(#auroraGreen)" />
+
+  <!-- Background Glacial Mountains -->
+  <polygon points="-20,200 60,110 160,200" fill="#BAE6FD" stroke="#0F172A" stroke-width="2.5" />
+  <polygon points="120,200 220,95 320,200" fill="#E0F2FE" stroke="#0F172A" stroke-width="2.5" />
+  <polygon points="270,200 350,125 430,200" fill="#93C5FD" stroke="#0F172A" stroke-width="2.5" />
+
+  <!-- Polar Ocean Water (Foreground) -->
+  <rect x="0" y="200" width="400" height="100" fill="url(#polarOcean)" stroke="#0F172A" stroke-width="3" />
+
+  <!-- Deep Iceberg Underwater Submerged Mass (Translucent Cyan) -->
+  <polygon points="30,215 370,215 330,285 70,285" fill="#0EA5E9" opacity="0.35" />
+
+  <!-- Gigantic Tabular Flat-Top Iceberg (Centerpiece) -->
+  <g transform="translate(0, 0)">
+    <!-- Flat Top Plateau Deck (White snow) -->
+    <polygon points="40,150 360,150 375,175 25,175" fill="url(#iceTop)" stroke="#0F172A" stroke-width="4" stroke-linejoin="round" />
+    
+    <!-- Vertical Glacial Shear Cliffs -->
+    <polygon points="25,175 375,175 365,225 35,225" fill="url(#iceCliff)" stroke="#0F172A" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Vertical Glacial Fractures & Crevasses -->
+    <g stroke="#0369A1" stroke-width="2.5">
+      <line x1="85" y1="175" x2="90" y2="225" />
+      <line x1="150" y1="175" x2="145" y2="225" />
+      <line x1="210" y1="175" x2="220" y2="225" />
+      <line x1="280" y1="175" x2="275" y2="225" />
+      <line x1="330" y1="175" x2="335" y2="225" />
+    </g>
+
+    <!-- Deep Blue Ice Crevasse Insets -->
+    <polygon points="145,185 152,185 149,215 142,215" fill="#082F49" />
+    <polygon points="275,180 282,180 279,210 272,210" fill="#082F49" />
+  </g>
+
+  <!-- Small Floating Ice Floe with Cute Cartoon Penguins (Foreground) -->
+  <g transform="translate(180, 235)">
+    <!-- Ice Floe -->
+    <polygon points="-45,0 45,0 35,18 -35,18" fill="#FFFFFF" stroke="#0F172A" stroke-width="3" />
+    <polygon points="-35,18 35,18 25,24 -25,24" fill="#38BDF8" stroke="#0F172A" stroke-width="2" />
+
+    <!-- Penguin 1 (Left) -->
+    <g transform="translate(-18, -4)">
+      <!-- Body -->
+      <ellipse cx="0" cy="-10" rx="7" ry="11" fill="#0F172A" />
+      <!-- White Belly -->
+      <ellipse cx="0" cy="-9" rx="4.5" ry="8" fill="#FFFFFF" />
+      <!-- Orange Feet -->
+      <ellipse cx="-3" cy="1" rx="2.5" ry="1.5" fill="#F97316" />
+      <ellipse cx="3" cy="1" rx="2.5" ry="1.5" fill="#F97316" />
+      <!-- Beak -->
+      <polygon points="0,-16 -3,-14 3,-14" fill="#F97316" />
+      <!-- Eyes -->
+      <circle cx="-2" cy="-18" r="1" fill="#FFFFFF" />
+      <circle cx="2" cy="-18" r="1" fill="#FFFFFF" />
+    </g>
+
+    <!-- Penguin 2 (Right, looking at friend) -->
+    <g transform="translate(15, -4)">
+      <ellipse cx="0" cy="-10" rx="7" ry="11" fill="#0F172A" />
+      <ellipse cx="0" cy="-9" rx="4.5" ry="8" fill="#FFFFFF" />
+      <ellipse cx="-3" cy="1" rx="2.5" ry="1.5" fill="#F97316" />
+      <ellipse cx="3" cy="1" rx="2.5" ry="1.5" fill="#F97316" />
+      <polygon points="-4,-14 0,-15 -2,-13" fill="#F97316" />
+      <circle cx="-1" cy="-18" r="1" fill="#FFFFFF" />
+    </g>
+  </g>
+</svg>

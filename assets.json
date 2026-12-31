@@ -1,0 +1,122 @@
+[
+  {
+    "category": "famous_places",
+    "filename": "area51.svg",
+    "path": "images/famous_places/area51.svg"
+  },
+  {
+    "category": "famous_places",
+    "filename": "wallstreet.svg",
+    "path": "images/famous_places/wallstreet.svg"
+  },
+  {
+    "category": "famous_places",
+    "filename": "mteverest.svg",
+    "path": "images/famous_places/mteverest.svg"
+  },
+  {
+    "category": "famous_places",
+    "filename": "hollywood.svg",
+    "path": "images/famous_places/hollywood.svg"
+  },
+  {
+    "category": "famous_places",
+    "filename": "siliconvalley.svg",
+    "path": "images/famous_places/siliconvalley.svg"
+  },
+  {
+    "category": "famous_places",
+    "filename": "lasvegas.svg",
+    "path": "images/famous_places/lasvegas.svg"
+  },
+  {
+    "category": "famous_places",
+    "filename": "bermuda.svg",
+    "path": "images/famous_places/bermuda.svg"
+  },
+  {
+    "category": "famous_places",
+    "filename": "moon.svg",
+    "path": "images/famous_places/moon.svg"
+  },
+  {
+    "category": "famous_places",
+    "filename": "sahara.svg",
+    "path": "images/famous_places/sahara.svg"
+  },
+  {
+    "category": "famous_places",
+    "filename": "antarctica.svg",
+    "path": "images/famous_places/antarctica.svg"
+  },
+  {
+    "category": "historic_headlines",
+    "filename": "y2k.svg",
+    "path": "images/historic_headlines/y2k.svg"
+  },
+  {
+    "category": "historic_headlines",
+    "filename": "moon_landing.svg",
+    "path": "images/historic_headlines/moon_landing.svg"
+  },
+  {
+    "category": "historic_headlines",
+    "filename": "black_monday.svg",
+    "path": "images/historic_headlines/black_monday.svg"
+  },
+  {
+    "category": "historic_headlines",
+    "filename": "dotcom.svg",
+    "path": "images/historic_headlines/dotcom.svg"
+  },
+  {
+    "category": "historic_headlines",
+    "filename": "lehman_2008.svg",
+    "path": "images/historic_headlines/lehman_2008.svg"
+  },
+  {
+    "category": "historic_headlines",
+    "filename": "roaring_twenties.svg",
+    "path": "images/historic_headlines/roaring_twenties.svg"
+  },
+  {
+    "category": "historic_headlines",
+    "filename": "gold_rush.svg",
+    "path": "images/historic_headlines/gold_rush.svg"
+  },
+  {
+    "category": "historic_headlines",
+    "filename": "space_race.svg",
+    "path": "images/historic_headlines/space_race.svg"
+  },
+  {
+    "category": "historic_headlines",
+    "filename": "internet_boom.svg",
+    "path": "images/historic_headlines/internet_boom.svg"
+  },
+  {
+    "category": "historic_headlines",
+    "filename": "great_crash.svg",
+    "path": "images/historic_headlines/great_crash.svg"
+  },
+  {
+    "category": "card_skins",
+    "filename": "platinum_titanium_front.png",
+    "path": "images/card_skins/platinum_titanium_front.png"
+  },
+  {
+    "category": "card_skins",
+    "filename": "platinum_titanium_back.png",
+    "path": "images/card_skins/platinum_titanium_back.png"
+  },
+  {
+    "category": "card_skins",
+    "filename": "platinum_puppy_medallion.png",
+    "path": "images/card_skins/platinum_puppy_medallion.png"
+  },
+  {
+    "category": "card_skins",
+    "filename": "canadian_maple_engraved.svg",
+    "path": "images/card_skins/canadian_maple_engraved.svg"
+  }
+]

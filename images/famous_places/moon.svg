@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="spaceDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="60%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+    <linearGradient id="lunarSurface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="50%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+    <linearGradient id="craterDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#64748B" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Cosmos -->
+  <rect width="400" height="300" fill="url(#spaceDeep)" />
+
+  <!-- Stars & Twinkles -->
+  <g fill="#FFFFFF">
+    <circle cx="30" cy="30" r="1.5" />
+    <circle cx="80" cy="70" r="1" />
+    <circle cx="60" cy="140" r="2" />
+    <circle cx="40" cy="220" r="1.2" />
+    <circle cx="340" cy="40" r="2" />
+    <circle cx="370" cy="110" r="1" />
+    <circle cx="350" cy="190" r="1.8" />
+    <circle cx="320" cy="260" r="1.2" />
+    <circle cx="150" cy="20" r="1.5" />
+    <circle cx="260" cy="25" r="1" />
+  </g>
+
+  <!-- Cosmic Blue Earth in Distance (Corner) -->
+  <g transform="translate(60, 55)">
+    <circle cx="0" cy="0" r="18" fill="#0284C7" stroke="#38BDF8" stroke-width="2" />
+    <!-- Cartoon Continents -->
+    <path d="M -10 -8 Q -2 -14 6 -8 Q 12 2 4 8 Q -6 10 -10 -8 Z" fill="#22C55E" />
+    <!-- Cloud Swirls -->
+    <path d="M -14 0 Q 0 -6 14 0" stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.8" />
+  </g>
+
+  <!-- The Giant Stylized Cartoon Full Moon (Center) -->
+  <g transform="translate(200, 150)">
+    <!-- Lunar Glow Aura -->
+    <circle cx="0" cy="0" r="108" fill="#F8FAFC" opacity="0.08" />
+    <circle cx="0" cy="0" r="98" fill="#F8FAFC" opacity="0.12" />
+
+    <!-- Main Moon Sphere -->
+    <circle cx="0" cy="0" r="88" fill="url(#lunarSurface)" stroke="#0F172A" stroke-width="4.5" />
+
+    <!-- Lunar Maria (Dark Basalt Plains / Sea of Tranquility) -->
+    <!-- Mare Tranquillitatis -->
+    <path d="M 10 -40 Q 45 -55 60 -25 Q 55 10 25 0 Q 0 -15 10 -40 Z" fill="url(#craterDark)" opacity="0.85" />
+    <!-- Oceanus Procellarum (Left Mare) -->
+    <path d="M -55 -20 Q -25 -45 -15 -10 Q -20 35 -60 25 Q -70 5 -55 -20 Z" fill="url(#craterDark)" opacity="0.85" />
+    <!-- Mare Imbrium (Top) -->
+    <path d="M -20 -65 Q 15 -75 25 -45 Q -5 -40 -20 -65 Z" fill="url(#craterDark)" opacity="0.85" />
+    <!-- Mare Fecunditatis (Bottom) -->
+    <path d="M 20 20 Q 55 15 50 45 Q 15 55 20 20 Z" fill="url(#craterDark)" opacity="0.85" />
+
+    <!-- Prominent Detailed Cartoon Craters (with bevel rim) -->
+    <!-- Crater Tycho (Bottom Center with Ray System) -->
+    <g transform="translate(-10, 52)">
+      <!-- Rays -->
+      <line x1="0" y1="0" x2="-45" y2="25" stroke="#FFFFFF" stroke-width="1.5" opacity="0.8" />
+      <line x1="0" y1="0" x2="35" y2="25" stroke="#FFFFFF" stroke-width="1.5" opacity="0.8" />
+      <line x1="0" y1="0" x2="-20" y2="-40" stroke="#FFFFFF" stroke-width="1.5" opacity="0.8" />
+      <line x1="0" y1="0" x2="25" y2="-35" stroke="#FFFFFF" stroke-width="1.5" opacity="0.8" />
+      <!-- Crater Bowl -->
+      <circle cx="0" cy="0" r="10" fill="#475569" stroke="#0F172A" stroke-width="2" />
+      <circle cx="-2" cy="-2" r="8" fill="#334155" />
+      <!-- Central Peak -->
+      <circle cx="-1" cy="-1" r="2" fill="#F8FAFC" />
+    </g>
+
+    <!-- Copernicus Crater -->
+    <g transform="translate(-25, -5)">
+      <circle cx="0" cy="0" r="12" fill="#475569" stroke="#0F172A" stroke-width="2" />
+      <circle cx="-2" cy="-2" r="9" fill="#1E293B" />
+      <circle cx="0" cy="0" r="2.5" fill="#FFFFFF" />
+    </g>
+
+    <!-- Kepler Crater -->
+    <g transform="translate(-52, 5)">
+      <circle cx="0" cy="0" r="7" fill="#475569" stroke="#0F172A" stroke-width="1.5" />
+      <circle cx="-1" cy="-1" r="5" fill="#1E293B" />
+    </g>
+
+    <!-- Small Craters scattered -->
+    <circle cx="45" cy="-8" r="5" fill="#475569" stroke="#0F172A" stroke-width="1.2" />
+    <circle cx="-15" cy="-45" r="6" fill="#475569" stroke="#0F172A" stroke-width="1.2" />
+    <circle cx="15" cy="65" r="4.5" fill="#475569" stroke="#0F172A" stroke-width="1.2" />
+
+    <!-- Apollo Lunar Lander / Rocket Silhouette on Edge -->
+    <g transform="translate(68, -48) rotate(45)">
+      <rect x="-3" y="-8" width="6" height="10" fill="#FEF08A" stroke="#0F172A" stroke-width="1" />
+      <polygon points="0,-14 -4,-8 4,-8" fill="#EF4444" stroke="#0F172A" stroke-width="1" />
+      <line x1="-3" y1="2" x2="-6" y2="8" stroke="#0F172A" stroke-width="1.5" />
+      <line x1="3" y1="2" x2="6" y2="8" stroke="#0F172A" stroke-width="1.5" />
+    </g>
+  </g>
+</svg>

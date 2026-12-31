@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="seaCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="40%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#115E59" />
+    </linearGradient>
+    <linearGradient id="triangleGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F43F5E" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Ocean Sea -->
+  <rect width="400" height="300" fill="url(#seaCyan)" />
+
+  <!-- Oceanic Depth Contour Rings / Vortex Spirals -->
+  <path d="M 200 150 m -90,0 a 90,45 0 1,0 180,0 a 90,45 0 1,0 -180,0" fill="none" stroke="#2DD4BF" stroke-width="2" opacity="0.4" stroke-dasharray="8,6" />
+  <path d="M 200 150 m -60,0 a 60,30 0 1,0 120,0 a 60,30 0 1,0 -120,0" fill="none" stroke="#2DD4BF" stroke-width="2" opacity="0.6" stroke-dasharray="6,4" />
+  <path d="M 200 150 m -30,0 a 30,15 0 1,0 60,0 a 30,15 0 1,0 -60,0" fill="none" stroke="#5EEAD4" stroke-width="2.5" />
+
+  <!-- Swirling Oceanic Waves -->
+  <path d="M 20 80 Q 60 70 100 80 Q 140 90 180 80 Q 220 70 260 80 Q 300 90 340 80 Q 380 70 420 80" fill="none" stroke="#7DD3FC" stroke-width="2.5" opacity="0.6" />
+  <path d="M 0 220 Q 50 210 100 220 Q 150 230 200 220 Q 250 210 300 220 Q 350 230 400 220" fill="none" stroke="#7DD3FC" stroke-width="2.5" opacity="0.6" />
+
+  <!-- Glowing Bermuda Triangle Perimeter Lines -->
+  <polygon points="200,45 340,230 60,230" fill="none" stroke="url(#triangleGlow)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="200,45 340,230 60,230" fill="#A855F7" opacity="0.12" />
+
+  <!-- Vertex Node 1: Bermuda Island (Top) -->
+  <g transform="translate(200, 45)">
+    <circle cx="0" cy="0" r="14" fill="#F43F5E" stroke="#FFFFFF" stroke-width="3" />
+    <circle cx="0" cy="0" r="5" fill="#FFFFFF" />
+    <text x="-24" y="-18" font-size="10" font-family="sans-serif" font-weight="900" fill="#FFFFFF" stroke="#0F172A" stroke-width="0.5">BERMUDA</text>
+  </g>
+
+  <!-- Vertex Node 2: Puerto Rico (Bottom Right) -->
+  <g transform="translate(340, 230)">
+    <circle cx="0" cy="0" r="14" fill="#A855F7" stroke="#FFFFFF" stroke-width="3" />
+    <circle cx="0" cy="0" r="5" fill="#FFFFFF" />
+    <text x="-38" y="24" font-size="10" font-family="sans-serif" font-weight="900" fill="#FFFFFF" stroke="#0F172A" stroke-width="0.5">PUERTO RICO</text>
+  </g>
+
+  <!-- Vertex Node 3: Miami, Florida (Bottom Left) -->
+  <g transform="translate(60, 230)">
+    <circle cx="0" cy="0" r="14" fill="#06B6D4" stroke="#FFFFFF" stroke-width="3" />
+    <circle cx="0" cy="0" r="5" fill="#FFFFFF" />
+    <text x="-16" y="24" font-size="10" font-family="sans-serif" font-weight="900" fill="#FFFFFF" stroke="#0F172A" stroke-width="0.5">MIAMI</text>
+  </g>
+
+  <!-- Lost Ship Ghost Silhouette (Center) -->
+  <g transform="translate(195, 140) rotate(-10)">
+    <!-- Hull -->
+    <path d="M -25 10 L 25 10 L 18 20 L -18 20 Z" fill="#F8FAFC" stroke="#0F172A" stroke-width="2.5" />
+    <!-- Masts -->
+    <line x1="-8" y1="10" x2="-8" y2="-15" stroke="#0F172A" stroke-width="2" />
+    <line x1="8" y1="10" x2="8" y2="-12" stroke="#0F172A" stroke-width="2" />
+    <!-- Sails -->
+    <path d="M -8 -12 Q 2 -10 -8 2 Z" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5" />
+    <path d="M 8 -10 Q 18 -8 8 3 Z" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5" />
+  </g>
+
+  <!-- Spinning Vintage Compass Rose (Corner) -->
+  <g transform="translate(60, 60) scale(0.8)">
+    <circle cx="0" cy="0" r="28" fill="#1E293B" stroke="#FDE047" stroke-width="3" />
+    <polygon points="0,-24 5,-6 0,-2 -5,-6" fill="#EF4444" stroke="#0F172A" stroke-width="1" />
+    <polygon points="0,24 5,6 0,2 -5,6" fill="#94A3B8" stroke="#0F172A" stroke-width="1" />
+    <polygon points="24,0 6,5 2,0 6,-5" fill="#94A3B8" stroke="#0F172A" stroke-width="1" />
+    <polygon points="-24,0 -6,5 -2,0 -6,-5" fill="#94A3B8" stroke="#0F172A" stroke-width="1" />
+    <circle cx="0" cy="0" r="4" fill="#FDE047" stroke="#0F172A" stroke-width="1.5" />
+    <text x="-3" y="-12" font-size="7" font-weight="900" fill="#FFFFFF">N</text>
+  </g>
+
+  <!-- Mystery Question Mark Sparkles -->
+  <text x="290" y="100" font-size="28" font-weight="900" fill="#FDE047" opacity="0.8">?</text>
+  <text x="120" y="190" font-size="20" font-weight="900" fill="#F43F5E" opacity="0.8">?</text>
+</svg>

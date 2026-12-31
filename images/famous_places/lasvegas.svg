@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="vegasNight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="60%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#312E81" />
+    </linearGradient>
+    <linearGradient id="neonStar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="signCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Midnight Vegas Sky -->
+  <rect width="400" height="300" fill="url(#vegasNight)" />
+
+  <!-- Twinkling Neon Stars -->
+  <circle cx="30" cy="40" r="2" fill="#F43F5E" />
+  <circle cx="80" cy="20" r="2.5" fill="#38BDF8" />
+  <circle cx="330" cy="30" r="2" fill="#FDE047" />
+  <circle cx="370" cy="60" r="3" fill="#A855F7" />
+  <circle cx="50" cy="110" r="1.5" fill="#FFFFFF" />
+  <circle cx="350" cy="120" r="2" fill="#34D399" />
+
+  <!-- Distant Casino Skyline & Searchlights -->
+  <polygon points="120,300 160,0 200,0 240,300" fill="#38BDF8" opacity="0.12" />
+  <polygon points="220,300 270,0 300,0 350,300" fill="#EC4899" opacity="0.1" />
+
+  <!-- Background Casino Silhouettes with glowing windows -->
+  <rect x="20" y="160" width="50" height="140" fill="#1E293B" stroke="#0F172A" stroke-width="2" />
+  <polygon points="45,130 20,160 70,160" fill="#0284C7" stroke="#0F172A" stroke-width="2" />
+  <rect x="330" y="150" width="55" height="150" fill="#1E293B" stroke="#0F172A" stroke-width="2" />
+
+  <!-- Palm Trees on Sides -->
+  <g transform="translate(45, 170)">
+    <path d="M 0 130 Q 15 60 5 0" fill="none" stroke="#78350F" stroke-width="6" stroke-linecap="round" />
+    <g transform="translate(5, 0)" fill="#10B981" stroke="#0F172A" stroke-width="2">
+      <path d="M 0 0 Q -25 -20 -35 0 Q -15 0 0 0 Z" />
+      <path d="M 0 0 Q 0 -30 15 -35 Q 5 -10 0 0 Z" />
+      <path d="M 0 0 Q 25 -20 35 5 Q 15 5 0 0 Z" />
+      <path d="M 0 0 Q -15 20 -25 25 Q -5 10 0 0 Z" />
+    </g>
+  </g>
+
+  <!-- The Iconic Welcome to Las Vegas Sign Structure (Center) -->
+  <g transform="translate(200, 130)">
+    <!-- Supporting Blue Steel Posts -->
+    <line x1="-35" y1="50" x2="-35" y2="170" stroke="#0284C7" stroke-width="7" stroke-linecap="round" />
+    <line x1="35" y1="50" x2="35" y2="170" stroke="#0284C7" stroke-width="7" stroke-linecap="round" />
+    <line x1="-35" y1="120" x2="35" y2="120" stroke="#0284C7" stroke-width="4" />
+    <line x1="-35" y1="145" x2="35" y2="145" stroke="#0284C7" stroke-width="4" />
+
+    <!-- Huge Glowing 8-Pointed Starburst on Top -->
+    <g transform="translate(0, -65)">
+      <polygon points="0,-28 7,-7 28,0 7,7 0,28 -7,7 -28,0 -7,-7" fill="url(#neonStar)" stroke="#0F172A" stroke-width="3" />
+      <circle cx="0" cy="0" r="5" fill="#EF4444" />
+    </g>
+
+    <!-- Main Diamond Neon Sign Board -->
+    <polygon points="0,-55 125,0 0,55 -125,0" fill="#FEF08A" stroke="#0F172A" stroke-width="5" stroke-linejoin="round" />
+    <!-- Inner Cyan Inset Panel -->
+    <polygon points="0,-48 114,0 0,48 -114,0" fill="url(#signCyan)" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round" />
+
+    <!-- 7 Red Circles for W-E-L-C-O-M-E -->
+    <g transform="translate(-75, -28)">
+      <circle cx="0" cy="0" r="8" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5" />
+      <text x="-4.5" y="3.5" font-size="9" font-family="sans-serif" font-weight="900" fill="#FFFFFF">W</text>
+      
+      <circle cx="25" cy="0" r="8" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5" />
+      <text x="21.5" y="3.5" font-size="9" font-family="sans-serif" font-weight="900" fill="#FFFFFF">E</text>
+
+      <circle cx="50" cy="0" r="8" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5" />
+      <text x="47" y="3.5" font-size="9" font-family="sans-serif" font-weight="900" fill="#FFFFFF">L</text>
+
+      <circle cx="75" cy="0" r="8" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5" />
+      <text x="70.5" y="3.5" font-size="9" font-family="sans-serif" font-weight="900" fill="#FFFFFF">C</text>
+
+      <circle cx="100" cy="0" r="8" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5" />
+      <text x="95.5" y="3.5" font-size="9" font-family="sans-serif" font-weight="900" fill="#FFFFFF">O</text>
+
+      <circle cx="125" cy="0" r="8" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5" />
+      <text x="120" y="3.5" font-size="9" font-family="sans-serif" font-weight="900" fill="#FFFFFF">M</text>
+
+      <circle cx="150" cy="0" r="8" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5" />
+      <text x="146.5" y="3.5" font-size="9" font-family="sans-serif" font-weight="900" fill="#FFFFFF">E</text>
+    </g>
+
+    <!-- TO Fabulous -->
+    <text x="-42" y="-7" font-size="10" font-family="cursive, sans-serif" font-weight="bold" fill="#FEF08A" font-style="italic">to Fabulous</text>
+
+    <!-- LAS VEGAS -->
+    <text x="-70" y="16" font-size="18" font-family="sans-serif" font-weight="900" fill="#FFFFFF" stroke="#0F172A" stroke-width="1" letter-spacing="1">LAS VEGAS</text>
+
+    <!-- NEVADA -->
+    <text x="-25" y="32" font-size="9" font-family="sans-serif" font-weight="900" fill="#38BDF8" letter-spacing="2">NEVADA</text>
+
+    <!-- Neon Perimeter Bulbs -->
+    <g fill="#FDE047">
+      <circle cx="-110" cy="0" r="2.5" />
+      <circle cx="-85" cy="-18" r="2.5" />
+      <circle cx="-55" cy="-32" r="2.5" />
+      <circle cx="-25" cy="-42" r="2.5" />
+      <circle cx="0" cy="-48" r="2.5" />
+      <circle cx="25" cy="-42" r="2.5" />
+      <circle cx="55" cy="-32" r="2.5" />
+      <circle cx="85" cy="-18" r="2.5" />
+      <circle cx="110" cy="0" r="2.5" />
+      
+      <circle cx="-85" cy="18" r="2.5" />
+      <circle cx="-55" cy="32" r="2.5" />
+      <circle cx="-25" cy="42" r="2.5" />
+      <circle cx="0" cy="48" r="2.5" />
+      <circle cx="25" cy="42" r="2.5" />
+      <circle cx="55" cy="32" r="2.5" />
+      <circle cx="85" cy="18" r="2.5" />
+    </g>
+  </g>
+
+  <!-- Rolling Dice in Corner -->
+  <g transform="translate(330, 240) rotate(15)">
+    <rect x="-14" y="-14" width="28" height="28" rx="5" fill="#EF4444" stroke="#0F172A" stroke-width="2.5" />
+    <circle cx="0" cy="0" r="2.5" fill="#FFFFFF" />
+    <circle cx="-7" cy="-7" r="2.5" fill="#FFFFFF" />
+    <circle cx="7" cy="7" r="2.5" fill="#FFFFFF" />
+  </g>
+</svg>
